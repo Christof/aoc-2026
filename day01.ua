@@ -20,14 +20,20 @@ ExampleInput ← $ 57
                $ 43
                $ 76
 
-Part₁ ← /× ⊏ ↙3⍖ ⊕(⊃⧻⊢) ⊸⊛ ⊜⋕⊸≠ @\n
+NumArray ← ⊜⋕ ⊸≠ @\n
+
+Part₁ ← /× ⊏ ↙3⍖ ⊕(⊃⧻⊢) ⊸⊛ NumArray
 
 ˙⍤ = 186276 Part₁ ExampleInput
 
 Part₁ &fras "day1.txt"
 
-Part₂ ← /× ⊏ ↙3⍏ ⊕(⊃⧻⊢) ⊸⊛ ⊜⋕⊸≠ @\n
+Part₂ ← /× ⊏ ↙3⍏ ⊕(⊃⧻⊢) ⊸⊛ NumArray
 
 ˙⍤ = 193050 Part₂ ExampleInput
 
 Part₂ &fras "day1.txt"
+
+Solve! ← /× ⊏ ↙3 ^0 ⊕(⊃⧻⊢) ⊸⊛ NumArray
+˙⍤ = 186276 Solve!⍖ ExampleInput
+˙⍤ = 193050 Solve!⍏ ExampleInput
